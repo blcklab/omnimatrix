@@ -1,0 +1,23 @@
+<main class="om-shell">
+  <header>
+    <div class="om-kicker">BLCKLAB / OmniMatrix / 0.1.0-alpha.22</div>
+    <h1>Smart Payload Workshop</h1>
+    <p>Build typed payloads and inspect safe action plans without executing them.</p>
+  </header>
+  <div class="om-grid">
+    <section class="om-card" aria-label="Controls">
+      <h2>Configuration</h2>
+      <label for="omni-kind">Payload type</label>
+      <select id="omni-kind"><option value="url">HTTPS link</option><option value="email">Email</option><option value="contact">Contact</option><option value="wifi">Wi-Fi (demo)</option><option value="geo">Location</option></select>
+      <label for="omni-value">Value</label>
+      <input id="omni-value" value="https://github.com/blcklab/omnimatrix" maxlength="200">
+      <div class="om-actions"><button type="button" id="omni-build" class="om-primary">Build payload</button></div><p>Action plans are displayed only. No links are opened or messages sent.</p>
+      <p id="omni-status" class="om-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="om-card" aria-label="Optical output">
+      <h2>Optical output</h2>
+      <div id="omni-preview" class="om-preview"></div><pre id="omni-result" class="om-output" aria-live="polite"></pre>
+    </section>
+  </div>
+  <footer class="om-foot">Experimental optical format • Local processing • Not QR-compatible</footer>
+</main>

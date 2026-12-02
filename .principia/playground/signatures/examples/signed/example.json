@@ -1,0 +1,8 @@
+{
+  "description": "Sign an optical payload with an ephemeral P-256 key and verify its issuer.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

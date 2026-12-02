@@ -1,0 +1,23 @@
+<main class="om-shell">
+  <header>
+    <div class="om-kicker">BLCKLAB / OmniMatrix / 0.1.0-alpha.22</div>
+    <h1>Optical Decode Laboratory</h1>
+    <p>Decode generated raster pixels or a local image without a camera or network.</p>
+  </header>
+  <div class="om-grid">
+    <section class="om-card" aria-label="Controls">
+      <h2>Configuration</h2>
+      <label for="omni-payload">Message</label>
+      <textarea id="omni-payload" maxlength="1200">https://github.com/blcklab/omnimatrix</textarea><div class="om-actions"><button type="button" id="omni-generate" class="om-primary">Generate raster</button><button type="button" id="omni-scan">Decode pixels</button></div>
+      <label for="omni-file">Import local PNG / JPEG / WebP</label>
+      <input id="omni-file" type="file" accept="image/png,image/jpeg,image/webp">
+      <p>Images are processed locally, scaled to at most 1600 pixels on the longest side.</p>
+      <p id="omni-status" class="om-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="om-card" aria-label="Optical output">
+      <h2>Optical output</h2>
+      <div class="om-preview"><canvas id="omni-canvas" width="960" height="960" aria-label="Optical raster"></canvas></div><pre id="omni-result" class="om-output" aria-live="polite"></pre>
+    </section>
+  </div>
+  <footer class="om-foot">Experimental optical format • Local processing • Not QR-compatible</footer>
+</main>

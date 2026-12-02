@@ -1,0 +1,27 @@
+<main class="om-shell">
+  <header>
+    <div class="om-kicker">BLCKLAB / OmniMatrix / 0.1.0-alpha.22</div>
+    <h1>Transfer Observatory</h1>
+    <p>Split a message into optical symbols, collect in any order and verify reassembly.</p>
+  </header>
+  <div class="om-grid">
+    <section class="om-card" aria-label="Controls">
+      <h2>Configuration</h2>
+      <label for="omni-payload">Transfer contents</label>
+      <textarea id="omni-payload" maxlength="2400">OmniMatrix / Mission telemetry / Transmission 001. The optical transfer is collected in independent parts. Each part may arrive in a different order. The receiver verifies the complete payload before presenting recovered data. BLCKLAB experimental optical laboratory.</textarea>
+      <label for="omni-chunk-size">Payload bytes per chunk</label>
+      <select id="omni-chunk-size"><option>128</option><option>256</option><option>512</option></select>
+      <div class="om-actions"><button type="button" id="omni-split" class="om-primary">Create transfer</button></div>
+      <div class="om-actions"><button type="button" id="omni-prev">Previous</button><button type="button" id="omni-next">Next</button><button type="button" id="omni-collect" class="om-primary">Collect current part</button><button type="button" id="omni-reverse">Collect all in reverse</button></div>
+      <label for="omni-progress">Verified parts</label>
+      <progress id="omni-progress" max="1" value="0"></progress>
+      <p id="omni-progress-text">0 / 0</p>
+      <p id="omni-status" class="om-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="om-card" aria-label="Optical output">
+      <h2>Optical output</h2>
+      <div id="omni-preview" class="om-preview"></div><p id="omni-part">No transfer yet.</p><pre id="omni-result" class="om-output" aria-live="polite"></pre>
+    </section>
+  </div>
+  <footer class="om-foot">Experimental optical format • Local processing • Not QR-compatible</footer>
+</main>

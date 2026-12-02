@@ -1,0 +1,23 @@
+<main class="om-shell">
+  <header>
+    <div class="om-kicker">BLCKLAB / OmniMatrix / 0.1.0-alpha.22</div>
+    <h1>Encryption Laboratory</h1>
+    <p>Wrap a sample message in authenticated encryption and verify recovery with a password.</p>
+  </header>
+  <div class="om-grid">
+    <section class="om-card" aria-label="Controls">
+      <h2>Configuration</h2>
+      <label for="omni-payload">Demo message</label>
+      <textarea id="omni-payload" maxlength="800">Private mission telemetry</textarea>
+      <label for="omni-password">Demo password (not a real secret)</label>
+      <input id="omni-password" type="password" autocomplete="off" value="demo-only-not-a-secret" maxlength="120">
+      <div class="om-actions"><button type="button" id="omni-encrypt" class="om-primary">Encrypt and encode</button><button type="button" id="omni-decrypt">Decrypt</button><button type="button" id="omni-wrong">Try wrong password</button></div><p>Experimental format; no independent security audit. Use sample data only.</p>
+      <p id="omni-status" class="om-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="om-card" aria-label="Optical output">
+      <h2>Optical output</h2>
+      <div id="omni-preview" class="om-preview"></div><pre id="omni-result" class="om-output" aria-live="polite"></pre>
+    </section>
+  </div>
+  <footer class="om-foot">Experimental optical format • Local processing • Not QR-compatible</footer>
+</main>

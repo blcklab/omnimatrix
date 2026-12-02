@@ -1,0 +1,52 @@
+<main class="om-shell">
+  <header>
+    <div class="om-kicker">BLCKLAB / OmniMatrix / 0.1.0-alpha.22</div>
+    <h1>Optical Studio</h1>
+    <p>Design circular, multicolor optical codes and verify their byte-level round trip.</p>
+  </header>
+  <div class="om-grid">
+    <section class="om-card" aria-label="Controls">
+      <h2>Configuration</h2>
+      <label for="omni-payload">Message</label>
+      <textarea id="omni-payload" maxlength="1200">https://github.com/blcklab/omnimatrix</textarea>
+      <label for="omni-size">Symbol geometry (S)</label>
+      <select id="omni-size">
+        <option value="64">64 · Compact</option>
+        <option value="96" selected>96 · Studio</option>
+        <option value="128">128 · Dense</option>
+        <option value="160">160 · Extended</option>
+      </select>
+      <label for="omni-palette">Color palette</label>
+      <select id="omni-palette">
+        <option>DENSE_8</option>
+        <option>RELIABLE_4</option>
+      </select>
+      <label for="omni-ecc">Error correction</label>
+      <select id="omni-ecc">
+        <option>LIGHT</option>
+        <option selected>MEDIUM</option>
+        <option>STRONG</option>
+      </select>
+      <label for="omni-mask">Data mask</label>
+      <select id="omni-mask"><option value="1">Enabled</option><option value="0">Disabled</option></select>
+      <div class="om-actions"><button type="button" id="omni-generate" class="om-primary">Generate symbol</button><button type="button" id="omni-restore">Restore defaults</button></div>
+      <details><summary>Generated SVG markup</summary>
+        <label for="omni-svg">Selectable SVG source</label>
+        <textarea id="omni-svg" readonly></textarea>
+      </details>
+      <p id="omni-status" class="om-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="om-card" aria-label="Optical output">
+      <h2>Optical output</h2>
+      <div id="omni-preview" class="om-preview"></div>
+      <div class="om-metrics">
+        <div class="om-metric"><span>Payload bytes</span><strong id="omni-bytes">—</strong></div>
+        <div class="om-metric"><span>Capacity</span><strong id="omni-capacity">—</strong></div>
+        <div class="om-metric"><span>Data cells</span><strong id="omni-cells">—</strong></div>
+      </div>
+      <label for="omni-usage">Capacity usage</label>
+      <progress id="omni-usage" max="1" value="0"></progress><pre id="omni-result" class="om-output" aria-live="polite"></pre>
+    </section>
+  </div>
+  <footer class="om-foot">Experimental optical format • Local processing • Not QR-compatible</footer>
+</main>

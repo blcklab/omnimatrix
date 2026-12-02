@@ -1,0 +1,23 @@
+<main class="om-shell">
+  <header>
+    <div class="om-kicker">BLCKLAB / OmniMatrix / 0.1.0-alpha.22</div>
+    <h1>File Envelope Laboratory</h1>
+    <p>Preserve a filename and media type around a real binary payload.</p>
+  </header>
+  <div class="om-grid">
+    <section class="om-card" aria-label="Controls">
+      <h2>Configuration</h2>
+      <label for="omni-name">Filename</label>
+      <input id="omni-name" value="mission.txt" maxlength="80">
+      <label for="omni-payload">File contents</label>
+      <textarea id="omni-payload" maxlength="1000">Mission 01 / Optical transmission</textarea>
+      <div class="om-actions"><button type="button" id="omni-pack" class="om-primary">Pack and recover</button></div>
+      <p id="omni-status" class="om-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="om-card" aria-label="Optical output">
+      <h2>Optical output</h2>
+      <div id="omni-preview" class="om-preview"></div><pre id="omni-result" class="om-output" aria-live="polite"></pre>
+    </section>
+  </div>
+  <footer class="om-foot">Experimental optical format • Local processing • Not QR-compatible</footer>
+</main>

@@ -1,0 +1,8 @@
+{
+  "description": "Build typed payloads and inspect safe action plans without executing them.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

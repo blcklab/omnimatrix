@@ -1,0 +1,8 @@
+{
+  "description": "Split a message into optical symbols, collect in any order and verify reassembly.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

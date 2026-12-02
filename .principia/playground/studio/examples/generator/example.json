@@ -1,0 +1,8 @@
+{
+  "description": "Design circular, multicolor optical codes and verify their byte-level round trip.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

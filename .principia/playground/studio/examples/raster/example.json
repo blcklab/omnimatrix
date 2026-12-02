@@ -1,0 +1,8 @@
+{
+  "description": "Decode generated raster pixels or a local image without a camera or network.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

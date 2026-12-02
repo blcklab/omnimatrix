@@ -11,3 +11,6 @@ research/fixtures/OMX-M6-S112-4096-PAYLOAD.png
 
 # Local ES256 keys; never commit or package them.
 .internal/
+
+# Principia examples are authored documentation.
+!/.principia/playground/**/examples/

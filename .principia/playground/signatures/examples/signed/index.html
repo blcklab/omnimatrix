@@ -1,0 +1,20 @@
+<main class="om-shell">
+  <header>
+    <div class="om-kicker">BLCKLAB / OmniMatrix / 0.1.0-alpha.22</div>
+    <h1>Signature Laboratory</h1>
+    <p>Sign an optical payload with an ephemeral P-256 key and verify its issuer.</p>
+  </header>
+  <div class="om-grid">
+    <section class="om-card" aria-label="Controls">
+      <h2>Configuration</h2>
+      <label for="omni-payload">Message</label>
+      <textarea id="omni-payload" maxlength="1200">https://github.com/blcklab/omnimatrix</textarea><div class="om-actions"><button type="button" id="omni-sign" class="om-primary">Sign and encode</button><button type="button" id="omni-verify">Verify</button><button type="button" id="omni-unknown">Unknown issuer</button></div><p>Keys are generated in memory for this demo. A trusted demo key is not proof of real-world identity.</p>
+      <p id="omni-status" class="om-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="om-card" aria-label="Optical output">
+      <h2>Optical output</h2>
+      <div id="omni-preview" class="om-preview"></div><pre id="omni-result" class="om-output" aria-live="polite"></pre>
+    </section>
+  </div>
+  <footer class="om-foot">Experimental optical format • Local processing • Not QR-compatible</footer>
+</main>

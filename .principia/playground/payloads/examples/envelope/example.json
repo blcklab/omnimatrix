@@ -1,0 +1,8 @@
+{
+  "description": "Preserve a filename and media type around a real binary payload.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

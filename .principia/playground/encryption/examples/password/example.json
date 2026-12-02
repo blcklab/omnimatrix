@@ -1,0 +1,8 @@
+{
+  "description": "Wrap a sample message in authenticated encryption and verify recovery with a password.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}

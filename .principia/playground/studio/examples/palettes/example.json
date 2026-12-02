@@ -1,0 +1,8 @@
+{
+  "description": "Compare the actual four-color and eight-color profiles using identical data.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 900
+  }
+}
