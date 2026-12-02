@@ -1,0 +1,16 @@
+{
+  "title": "OmniMatrix",
+  "description": "Experimental multicolor optical codes and offline data transfers.",
+  "project": {
+    "label": "blcklab/omnimatrix",
+    "url": "https://github.com/blcklab/omnimatrix"
+  },
+  "ref": "master",
+  "content": {
+    "root": "."
+  },
+  "entry": "README.md",
+  "playground": {
+    "manifest": ".principia/playground.json"
+  }
+}

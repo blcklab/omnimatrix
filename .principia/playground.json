@@ -1,0 +1,216 @@
+{
+  "title": "OmniMatrix Playground",
+  "description": "Optical encoding, decoding and offline transfer laboratories.",
+  "defaultPlugin": "studio",
+  "plugins": [
+    {
+      "id": "studio",
+      "label": "Optical Studio",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/omnimatrix",
+        "version": "0.1.0-alpha.22",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/studio/examples",
+      "defaultExample": "generator",
+      "examples": [
+        {
+          "id": "generator",
+          "label": "Optical Studio",
+          "description": "Design circular, multicolor optical codes and verify their byte-level round trip.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        },
+        {
+          "id": "palettes",
+          "label": "Palette Laboratory",
+          "description": "Compare the actual four-color and eight-color profiles using identical data.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        },
+        {
+          "id": "raster",
+          "label": "Optical Decode Laboratory",
+          "description": "Decode generated raster pixels or a local image without a camera or network.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        }
+      ]
+    },
+    {
+      "id": "payloads",
+      "label": "Payloads & Actions",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/omnimatrix",
+        "version": "0.1.0-alpha.22",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/payloads/examples",
+      "defaultExample": "smart",
+      "examples": [
+        {
+          "id": "smart",
+          "label": "Smart Payload Workshop",
+          "description": "Build typed payloads and inspect safe action plans without executing them.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        },
+        {
+          "id": "envelope",
+          "label": "File Envelope Laboratory",
+          "description": "Preserve a filename and media type around a real binary payload.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        }
+      ],
+      "imports": [
+        {
+          "id": "payloads",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/omnimatrix",
+            "version": "0.1.0-alpha.22",
+            "path": "dist/payloads/index.js"
+          }
+        },
+        {
+          "id": "actions",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/omnimatrix",
+            "version": "0.1.0-alpha.22",
+            "path": "dist/actions/index.js"
+          }
+        },
+        {
+          "id": "envelopes",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/omnimatrix",
+            "version": "0.1.0-alpha.22",
+            "path": "dist/envelopes/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfers",
+      "label": "Multisymbol Transfers",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/omnimatrix",
+        "version": "0.1.0-alpha.22",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/transfers/examples",
+      "defaultExample": "transfer",
+      "examples": [
+        {
+          "id": "transfer",
+          "label": "Transfer Observatory",
+          "description": "Split a message into optical symbols, collect in any order and verify reassembly.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        }
+      ],
+      "imports": [
+        {
+          "id": "transfers",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/omnimatrix",
+            "version": "0.1.0-alpha.22",
+            "path": "dist/transfers/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "id": "encryption",
+      "label": "Encryption",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/omnimatrix",
+        "version": "0.1.0-alpha.22",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/encryption/examples",
+      "defaultExample": "password",
+      "examples": [
+        {
+          "id": "password",
+          "label": "Encryption Laboratory",
+          "description": "Wrap a sample message in authenticated encryption and verify recovery with a password.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        }
+      ],
+      "imports": [
+        {
+          "id": "encryption",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/omnimatrix",
+            "version": "0.1.0-alpha.22",
+            "path": "dist/encryption/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "id": "signatures",
+      "label": "Digital Signatures",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/omnimatrix",
+        "version": "0.1.0-alpha.22",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/signatures/examples",
+      "defaultExample": "signed",
+      "examples": [
+        {
+          "id": "signed",
+          "label": "Signature Laboratory",
+          "description": "Sign an optical payload with an ephemeral P-256 key and verify its issuer.",
+          "viewport": {
+            "preset": "responsive",
+            "height": 900
+          }
+        }
+      ],
+      "imports": [
+        {
+          "id": "signatures",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/omnimatrix",
+            "version": "0.1.0-alpha.22",
+            "path": "dist/signatures/index.js"
+          }
+        }
+      ]
+    }
+  ]
+}
